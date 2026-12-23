@@ -1,0 +1,174 @@
+dataset,year,segment,units_million,value_million,currency,status,source,note
+world_trade,2010,digital display,253.7,810.4,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (7% of value)
+world_trade,2010,mechanical,19.9,13953.6,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (10% of value)
+world_trade,2010,quartz,886.8,12359.6,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (6% of value)
+world_trade,2011,digital display,249.4,1025.3,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (3% of value)
+world_trade,2011,mechanical,21.9,19564.0,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (4% of value)
+world_trade,2011,quartz,898.2,15092.0,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (5% of value)
+world_trade,2012,digital display,239.4,1110.0,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (7% of value)
+world_trade,2012,mechanical,21.8,21726.1,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (32% of value)
+world_trade,2012,quartz,837.2,15953.4,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (6% of value)
+world_trade,2013,digital display,,1138.1,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units blank: no reliable count from Hong Kong
+world_trade,2013,mechanical,,23629.9,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units blank: no reliable count from Hong Kong
+world_trade,2013,quartz,,16420.3,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units blank: no reliable count from Hong Kong
+world_trade,2014,digital display,205.2,1256.1,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (9% of value)
+world_trade,2014,mechanical,25.7,25425.3,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (18% of value)
+world_trade,2014,quartz,829.0,16853.4,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (12% of value)
+world_trade,2015,digital display,,1219.0,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units blank: no reliable count from China
+world_trade,2015,mechanical,,24490.6,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units blank: no reliable count from China
+world_trade,2015,quartz,,15869.3,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units blank: no reliable count from China
+world_trade,2016,digital display,,1053.8,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units blank: no reliable count from China
+world_trade,2016,mechanical,,22221.7,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units blank: no reliable count from China
+world_trade,2016,quartz,,14304.2,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units blank: no reliable count from China
+world_trade,2017,digital display,,958.7,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units blank: no reliable count from China
+world_trade,2017,mechanical,,23154.1,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units blank: no reliable count from China
+world_trade,2017,quartz,,14027.2,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units blank: no reliable count from China
+world_trade,2018,digital display,193.5,1042.7,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (7% of value)
+world_trade,2018,mechanical,,24522.8,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units blank: no reliable count from China
+world_trade,2018,quartz,,14194.0,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units blank: no reliable count from China
+world_trade,2019,digital display,200.7,1204.1,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (1% of value)
+world_trade,2019,mechanical,,25276.9,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units blank: no reliable count from China
+world_trade,2019,quartz,,13775.0,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units blank: no reliable count from China
+world_trade,2020,digital display,129.3,925.6,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (2% of value)
+world_trade,2020,mechanical,,21749.9,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units blank: no reliable count from China
+world_trade,2020,quartz,,10082.1,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units blank: no reliable count from China
+world_trade,2021,digital display,140.1,1160.6,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (12% of value)
+world_trade,2021,mechanical,,29807.1,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units blank: no reliable count from China
+world_trade,2021,quartz,485.9,12166.5,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (7% of value)
+world_trade,2022,digital display,191.9,1127.8,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (2% of value)
+world_trade,2022,mechanical,,31186.9,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units blank: no reliable count from China
+world_trade,2022,quartz,,11975.7,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units blank: no reliable count from China
+world_trade,2023,digital display,199.7,1169.9,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (1% of value)
+world_trade,2023,mechanical,30.4,35341.9,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (4% of value)
+world_trade,2023,quartz,507.6,12085.7,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (3% of value)
+world_trade,2024,digital display,215.6,1246.6,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (0% of value)
+world_trade,2024,mechanical,,34491.4,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units blank: no reliable count from China
+world_trade,2024,quartz,544.4,11951.6,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (8% of value)
+world_trade,2025,digital display,188.2,1590.6,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (4% of value)
+world_trade,2025,mechanical,23.0,36978.4,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (8% of value)
+world_trade,2025,quartz,539.4,12570.1,USD,official,"UN Comtrade public API (comtradeapi.un.org), exports to World, HS 9101+9102 wristwatches; 39 exporters reporting every year",units exclude exporters without a measured count (14% of value)
+smartwatch,2014,Strategy Analytics,4.6,,,estimate,Strategy Analytics: prnewswire.com/news-releases/strategy-analytics-apple-watch-to-ship-15-million-units-worldwide-in-2015-300046202.html,
+smartwatch,2015,Strategy Analytics,20.8,,,estimate,Strategy Analytics: gsmarena.com news 23147,
+smartwatch,2016,Strategy Analytics,21.1,,,estimate,Strategy Analytics: gsmarena.com news 23147,
+smartwatch,2017,Strategy Analytics,29.3,,,estimate,Strategy Analytics: businesswire.com 20190227006074,
+smartwatch,2018,Strategy Analytics,45.0,,,estimate,Strategy Analytics: businesswire.com 20190227006074,
+smartwatch,2018,IDC,75.3,,,derived,IDC: mobileworldlive.com earwear-drives-massive-wearables-shipment-growth,92.4M / 1.227 (IDC: 2019 up 22.7%)
+smartwatch,2019,IDC,92.4,,,estimate,IDC: mobileworldlive.com earwear-drives-massive-wearables-shipment-growth,"IDC category 'watches', broader than Strategy Analytics"
+smartwatch,2020,IDC,,,,missing,IDC,no published full-year total found
+smartwatch,2021,IDC,135.8,,,derived,IDC: mactech.com 2023/03/07 citing IDC,148.6M / 1.094 (IDC: 2022 up 9.4%)
+smartwatch,2022,IDC,148.6,,,estimate,IDC: mactech.com 2023/03/07 citing IDC,secondary report of IDC data
+smartwatch,2023,IDC,161.5,,,derived,IDC: iconnect007.com article 140030 (IDC release),148.6M x 1.087 (IDC: 2023 up 8.7%)
+smartwatch,2024,IDC,154.1,,,forecast,IDC: businesswire.com 20241216855749,"IDC forecast made Dec 2024, not a final count"
+smartwatch,2025,IDC,,,,missing,IDC,no published full-year unit total found; Counterpoint reports +4% growth
+swiss_price,2000,under 200 CHF,22.795,1231.2,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2000,200-500 CHF,3.144,1035.8,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2000,500-3000 CHF,3.229,3856.2,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2000,over 3000 CHF,0.488,3153.2,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2005,under 200 CHF,17.769,1072.2,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2005,200-500 CHF,2.574,841.3,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2005,500-3000 CHF,3.291,4285.5,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2005,over 3000 CHF,0.731,5218.8,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2010,under 200 CHF,18.853,1160.0,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2010,200-500 CHF,3.215,1042.5,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2010,500-3000 CHF,2.92,3858.0,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2010,over 3000 CHF,1.161,9093.8,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2015,under 200 CHF,18.644,1236.8,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2015,200-500 CHF,4.506,1424.9,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2015,500-3000 CHF,3.414,4161.0,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2015,over 3000 CHF,1.574,13415.3,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2020,under 200 CHF,7.204,541.0,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2020,200-500 CHF,2.595,817.7,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2020,500-3000 CHF,2.64,3408.8,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2020,over 3000 CHF,1.342,11371.2,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2021,under 200 CHF,8.041,644.5,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2021,200-500 CHF,2.815,888.4,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2021,500-3000 CHF,3.087,4131.4,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2021,over 3000 CHF,1.787,15555.1,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2022,under 200 CHF,8.384,682.9,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2022,200-500 CHF,2.193,676.1,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2022,500-3000 CHF,3.211,4332.1,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2022,over 3000 CHF,2.001,18003.0,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2023,under 200 CHF,9.326,779.1,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2023,200-500 CHF,2.201,661.0,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2023,500-3000 CHF,3.307,4390.5,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2023,over 3000 CHF,2.092,19697.6,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2024,under 200 CHF,8.772,732.8,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2024,200-500 CHF,1.907,585.0,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2024,500-3000 CHF,2.655,3604.1,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2024,over 3000 CHF,2.007,19900.9,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2025,under 200 CHF,8.317,704.1,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2025,200-500 CHF,1.794,554.3,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2025,500-3000 CHF,2.612,3609.7,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_price,2025,over 3000 CHF,1.871,19539.9,CHF,official,"Federation of the Swiss Watch Industry FH, histo_gp_261111_a.pdf","export price, not shop price"
+swiss_movement,2000,electronic,27.18,4862.4,CHF,official,"Federation of the Swiss Watch Industry FH, histo_elec-meca_261111_a.pdf",
+swiss_movement,2000,mechanical,2.476,4414.1,CHF,official,"Federation of the Swiss Watch Industry FH, histo_elec-meca_261111_a.pdf",
+swiss_movement,2005,electronic,20.996,4295.6,CHF,official,"Federation of the Swiss Watch Industry FH, histo_elec-meca_261111_a.pdf",
+swiss_movement,2005,mechanical,3.368,7122.1,CHF,official,"Federation of the Swiss Watch Industry FH, histo_elec-meca_261111_a.pdf",
+swiss_movement,2010,electronic,21.21,4229.7,CHF,official,"Federation of the Swiss Watch Industry FH, histo_elec-meca_261111_a.pdf",
+swiss_movement,2010,mechanical,4.939,10924.7,CHF,official,"Federation of the Swiss Watch Industry FH, histo_elec-meca_261111_a.pdf",
+swiss_movement,2015,electronic,20.325,3978.9,CHF,official,"Federation of the Swiss Watch Industry FH, histo_elec-meca_261111_a.pdf",
+swiss_movement,2015,mechanical,7.812,16259.1,CHF,official,"Federation of the Swiss Watch Industry FH, histo_elec-meca_261111_a.pdf",
+swiss_movement,2020,electronic,8.297,2246.8,CHF,official,"Federation of the Swiss Watch Industry FH, histo_elec-meca_261111_a.pdf",
+swiss_movement,2020,mechanical,5.483,13891.9,CHF,official,"Federation of the Swiss Watch Industry FH, histo_elec-meca_261111_a.pdf",
+swiss_movement,2021,electronic,9.385,2783.6,CHF,official,"Federation of the Swiss Watch Industry FH, histo_elec-meca_261111_a.pdf",
+swiss_movement,2021,mechanical,6.346,18435.8,CHF,official,"Federation of the Swiss Watch Industry FH, histo_elec-meca_261111_a.pdf",
+swiss_movement,2022,electronic,9.775,3119.7,CHF,official,"Federation of the Swiss Watch Industry FH, histo_elec-meca_261111_a.pdf",
+swiss_movement,2022,mechanical,6.014,20574.4,CHF,official,"Federation of the Swiss Watch Industry FH, histo_elec-meca_261111_a.pdf",
+swiss_movement,2023,electronic,10.64,3514.8,CHF,official,"Federation of the Swiss Watch Industry FH, histo_elec-meca_261111_a.pdf",
+swiss_movement,2023,mechanical,6.286,22013.4,CHF,official,"Federation of the Swiss Watch Industry FH, histo_elec-meca_261111_a.pdf",
+swiss_movement,2024,electronic,9.969,3585.3,CHF,official,"Federation of the Swiss Watch Industry FH, histo_elec-meca_261111_a.pdf",
+swiss_movement,2024,mechanical,5.373,21237.5,CHF,official,"Federation of the Swiss Watch Industry FH, histo_elec-meca_261111_a.pdf",
+swiss_movement,2025,electronic,9.386,3505.4,CHF,official,"Federation of the Swiss Watch Industry FH, histo_elec-meca_261111_a.pdf",
+swiss_movement,2025,mechanical,5.208,20902.6,CHF,official,"Federation of the Swiss Watch Industry FH, histo_elec-meca_261111_a.pdf",
+swiss_trade,2000,electronic,27.18,2882.8,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2000,mechanical,2.476,2617.0,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2001,electronic,23.672,2745.3,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2001,mechanical,2.49,2954.9,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2002,electronic,24.099,2783.9,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2002,mechanical,2.801,3461.9,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2003,electronic,21.875,2891.4,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2003,mechanical,2.73,4000.9,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2004,electronic,21.953,3289.3,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2004,mechanical,3.093,4881.8,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2005,electronic,20.996,3449.8,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2005,mechanical,3.368,5719.7,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2006,electronic,21.102,3511.4,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2006,mechanical,3.756,6650.2,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2007,electronic,21.679,4043.8,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2007,mechanical,4.213,8281.1,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2008,electronic,21.784,4245.4,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2008,mechanical,4.316,10407.4,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2009,electronic,17.958,3264.5,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2009,mechanical,3.737,8076.1,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2010,electronic,21.21,4066.0,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2010,mechanical,4.939,10501.9,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2011,electronic,23.64,5519.7,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2011,mechanical,6.153,14901.8,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2012,electronic,22.268,5210.5,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2012,mechanical,6.909,16341.5,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2013,electronic,20.637,4964.6,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2013,mechanical,7.474,17279.8,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2014,electronic,20.455,4823.7,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2014,mechanical,8.131,18103.5,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2015,electronic,20.319,4128.8,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2015,mechanical,7.808,16869.9,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2016,electronic,18.433,3644.8,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2016,mechanical,6.963,14883.5,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2017,electronic,17.072,3510.9,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2017,mechanical,7.236,15574.7,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2018,electronic,16.214,3685.5,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2018,mechanical,7.524,16711.3,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2019,electronic,13.398,3402.1,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2019,mechanical,7.236,17191.5,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2020,electronic,8.295,2392.1,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2020,mechanical,5.481,14796.7,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2021,electronic,9.385,3045.6,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2021,mechanical,6.346,20171.6,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2022,electronic,9.775,3266.9,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2022,mechanical,6.014,21545.2,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2023,electronic,10.64,3910.4,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2023,mechanical,6.286,24491.3,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2024,electronic,9.969,4023.3,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2024,mechanical,5.373,23832.1,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2025,electronic,9.387,4232.6,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",
+swiss_trade,2025,mechanical,5.212,25221.7,USD,official,"UN Comtrade public API (comtradeapi.un.org), Switzerland exports to World, HS 9101+9102 wristwatches",

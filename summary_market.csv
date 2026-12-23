@@ -1,0 +1,4 @@
+"segment","from_year","to_year","units_from_m","units_to_m","units_change_pct","value_from_m","value_to_m","value_change_pct","currency"
+"digital display",2014,2025,205.2,188.2,-8.285,1256.1,1590.6,26.63,"USD"
+"mechanical",2014,2025,25.7,23,-10.506,25425.3,36978.4,45.439,"USD"
+"quartz",2014,2025,829,539.4,-34.934,16853.4,12570.1,-25.415,"USD"
