@@ -1,0 +1,7 @@
+"var_x","var_y","pair_label","n_obs","pearson_r","t_statistic","p_value","ci_low","ci_high","significant_05","interpretation"
+"Swiss_Quartz_Units","Smartwatch_IDC_Units","Swiss quartz exports vs IDC smartwatch shipments (2018-2024)",6,-0.9105,-4.4049,0.0116,-0.9903,-0.3792,TRUE,"Very strong negative linear association, statistically significant (p < 0.05)."
+"Swiss_Quartz_Units","World_Quartz_Units","Swiss quartz exports vs World quartz exports (2010-2025)",8,0.9863,14.6442,0,0.9234,0.9976,TRUE,"Very strong positive linear association, highly significant (p < 0.01)."
+"Swiss_Under200_Units","Swiss_Over3000_Units","Swiss entry-level (<200 CHF) vs luxury (>3000 CHF) units",8,-0.5792,-1.7402,0.1325,-0.9117,0.2121,FALSE,"Moderate negative linear association, not statistically significant (p >= 0.05)."
+"World_Mech_Value","Swiss_Over3000_Units","World mechanical export value vs Swiss luxury (>3000 CHF) units",8,0.9428,6.9273,4e-04,0.7095,0.9898,TRUE,"Very strong positive linear association, highly significant (p < 0.01)."
+"World_Digital_Units","Smartwatch_IDC_Units","World digital exports (HS 9102.12) vs IDC smartwatches",6,0.0168,0.0337,0.9748,-0.8057,0.8172,FALSE,"Weak positive linear association, not statistically significant (p >= 0.05)."
+"Swiss_Quartz_Units","Swiss_Mech_Units","Swiss quartz exports vs Swiss mechanical exports (2010-2025)",16,0.4716,2.0009,0.0652,-0.0315,0.784,FALSE,"Moderate positive linear association, not statistically significant (p >= 0.05)."

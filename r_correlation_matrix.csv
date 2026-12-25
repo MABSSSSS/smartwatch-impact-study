@@ -1,0 +1,10 @@
+"variable","World_Quartz_Units","World_Digital_Units","World_Mech_Units","World_Mech_Value","Swiss_Quartz_Units","Swiss_Mech_Units","Swiss_Under200_Units","Swiss_Over3000_Units","Smartwatch_IDC_Units"
+"World_Quartz_Units",1,0.8011,-0.6806,-0.9014,0.9863,0.2515,0.9869,-0.9223,0.5776
+"World_Digital_Units",0.8011,1,-0.6839,-0.3742,0.7785,0.0041,0.7663,-0.048,0.0168
+"World_Mech_Units",-0.6806,-0.6839,1,0.701,-0.5867,0.3942,-0.6655,0.8645,NA
+"World_Mech_Value",-0.9014,-0.3742,0.701,1,-0.7255,-0.1759,-0.6619,0.9428,0.9636
+"Swiss_Quartz_Units",0.9863,0.7785,-0.5867,-0.7255,1,0.4716,0.9992,-0.587,-0.9105
+"Swiss_Mech_Units",0.2515,0.0041,0.3942,-0.1759,0.4716,1,0.3027,0.1685,-0.9049
+"Swiss_Under200_Units",0.9869,0.7663,-0.6655,-0.6619,0.9992,0.3027,1,-0.5792,0.9643
+"Swiss_Over3000_Units",-0.9223,-0.048,0.8645,0.9428,-0.587,0.1685,-0.5792,1,0.9721
+"Smartwatch_IDC_Units",0.5776,0.0168,NA,0.9636,-0.9105,-0.9049,0.9643,0.9721,1
