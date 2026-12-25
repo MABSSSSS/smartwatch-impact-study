@@ -740,7 +740,7 @@ def view_statistical_intelligence():
     section_header(
         "Statistical Intelligence",
         "Cross-segment correlation, hypothesis testing, and R diagnostic outputs",
-        "Compare Pearson, Spearman, and Kendall associations alongside R cor.test() confidence intervals.",
+        "Compare Pearson and Spearman associations alongside R cor.test() confidence intervals.",
     )
 
     tab_corr, tab_hyp, tab_r_gallery = st.tabs([
@@ -768,7 +768,7 @@ def view_statistical_intelligence():
                 ],
             )
             p1, p2, p3 = st.columns(3)
-            corr_method = p1.selectbox("Correlation Method", ["pearson", "spearman", "kendall"])
+            corr_method = p1.selectbox("Correlation Method", ["pearson", "spearman"])
             cmap_choice = p2.selectbox("Palette", ["coolwarm", "RdBu_r", "vlag", "YlGnBu"])
             annot_flag = p3.checkbox("Display Coefficients", value=True)
 
